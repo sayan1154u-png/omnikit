@@ -275,8 +275,18 @@ Please keep contributions modular, maintainable, and consistent with the project
 
 ---
 
-## 👨‍💻 Developer & Project Info
-- **Name:** Sayan Bairagi
-- **Roll No:** BWU/DCS/24/189
-- **Program:** Diploma in Computer Science & Engineering (Brainware University)
-- **GitHub:** [@sayan1154u-png](https://github.com/sayan1154u-png)
+
+## 👨‍💻 Project Team (Group Minor Project)
+- **Institution:** Brainware University, Barasat, West Bengal
+- **Program:** Diploma in Computer Science & Engineering
+- **GitHub Repository:** [OmniKit](https://github.com/sayan1154u-png/omnikit)
+
+| Sl. No. | Student Name | Student Code | Role & Contribution |
+| :---: | :--- | :--- | :--- |
+| 1 | **Sayan Bairagi** | `BWU/DCS/24/189` | Project Lead, Frontend Architecture & Next.js Integration |
+| 2 | **Abhishek Shaw** | `BWU/DCS/24/238` | Backend API Development (Python FastAPI) & Server Setup |
+| 3 | **Sujit Satpati** | `BWU/DCS/24/218` | UI/UX Design, Tailwind CSS Styling & Responsive Layout |
+| 4 | **Utkarsh Kumar** | `BWU/DCS/24/228` | Developer Utilities & Client-Side Processing Logic |
+| 5 | **Sourajit Nag**  | `BWU/DCS/24/194` | Document Tools (PDF/CSV), Testing & Documentation |
+
+---
